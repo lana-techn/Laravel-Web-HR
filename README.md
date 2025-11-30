@@ -7,6 +7,30 @@
 <a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
 </p>
 
+## 📸 Website Preview
+
+Berikut adalah preview dari Maulana HR Application:
+
+<div align="center">
+  <img src="./assets/Screenshot%202025-11-30%20at%2019.20.23.png" width="48%" alt="Dashboard" />
+  <img src="./assets/Screenshot%202025-11-30%20at%2019.21.23.png" width="48%" alt="Karyawan" />
+</div>
+
+<div align="center">
+  <img src="./assets/Screenshot%202025-11-30%20at%2019.21.32.png" width="48%" alt="Absensi" />
+  <img src="./assets/Screenshot%202025-11-30%20at%2019.21.46.png" width="48%" alt="Cuti" />
+</div>
+
+<div align="center">
+  <img src="./assets/Screenshot%202025-11-30%20at%2019.21.53.png" width="48%" alt="Gaji" />
+  <img src="./assets/Screenshot%202025-11-30%20at%2019.22.01.png" width="48%" alt="Profile" />
+</div>
+
+<div align="center">
+  <img src="./assets/Screenshot%202025-11-30%20at%2019.22.13.png" width="48%" alt="Settings" />
+  <img src="./assets/Screenshot%202025-11-30%20at%2019.22.23.png" width="48%" alt="Reports" />
+</div>
+
 ## About Laravel
 
 Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
